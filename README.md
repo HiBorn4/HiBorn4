@@ -27,8 +27,8 @@ flowchart TB
 | Project | What it does |
 |---|---|
 | [TravelMind](https://github.com/HiBorn4/TravelMind_AI_Backend) | Agentic RAG tourism assistant with app and admin dashboard |
-| [VoxTrail](https://github.com/HiBorn4/VoxTrail) | Voice and chat agent for travel booking and reimbursements |
-| [HR Analytics Agent](https://github.com/HiBorn4/HR_Agent) | Ask questions in plain English, get BigQuery SQL and charts |
+| [Travel and Reimbursement Agent](https://github.com/HiBorn4/travel-reimbursement-agent) | Voice and chat agent for travel booking and reimbursements |
+| [HR Analytics Agent](https://github.com/HiBorn4/hr-analytics-agent) | Ask questions in plain English, get BigQuery SQL and charts |
 | [TradeFlow-AI](https://github.com/HiBorn4/TradeFlow-AI) | Classifies logistics PDFs and extracts structured data |
 | [BRD-Genius](https://github.com/HiBorn4/BRD-Genius) | Turns meetings and documents into requirements documents |
 | [Glimpse](https://github.com/HiBorn4/glimpse-classic) | Find your event photos with face search |
