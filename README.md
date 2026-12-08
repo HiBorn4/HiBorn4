@@ -1,63 +1,37 @@
-### Hi there 👋
-<br />
-<h1 align="center"> Aryan Shirke - @HiBorn4 </h1>
+<h1 align="center">Aryan Shirke</h1>
+<p align="center"><b>AI Product Manager who builds</b> · MPS Information Science @ Cornell (May 2027)</p>
+<p align="center">
+  <a href="https://aryanshirke.com">Website</a> ·
+  <a href="https://www.linkedin.com/in/aryan-shirke/">LinkedIn</a> ·
+  <a href="https://twitter.com/ShirkeAryan2234">X</a>
+</p>
 
-## About Me
-I am Aryan Shirke, a passionate and dedicated computer science student pursuing my Bachelor of Technology (B.Tech) in Computer Science and Engineering at IIIT Dharwad. 
+## About me
+- 🎓 Master of Professional Studies, Information Science, **Cornell University**. B.Tech CSE, IIIT Dharwad (2025)
+- 🔭 Product Lead on a Cornell MPS capstone with Google: an open-source causal inference framework
+- 🧑‍🏫 Teaching Assistant Lead, INFO 4125/5125 Project Management
+- 💼 Previously Product Lead at Mahindra and freelance AI product consultant
+- 🚀 Founder of Glimpse, an AI-native event photo platform
 
-## Interests
-I am always eager to learn, collaborate, and contribute to meaningful projects in the field of technology. I constantly strive to expand my knowledge and stay up-to-date with the latest industry trends.
- 
-### 🛠 &nbsp;Tech Stack
+## What I work with
 
+```mermaid
+flowchart TB
+  PM((AI Product<br/>Manager))
+  PM --- S[Strategy<br/>Roadmaps · PRDs · OKRs · A/B testing]
+  PM --- A[Agentic AI<br/>Google ADK · LangGraph · MCP]
+  PM --- L[LLMs and RAG<br/>Gemini · OpenAI · Qdrant · FAISS]
+  PM --- M[ML<br/>PyTorch · Hugging Face · BigQuery ML]
+  PM --- E[Engineering<br/>Python · SQL · FastAPI · Next.js · Flutter]
+  PM --- C[Cloud<br/>GCP · Azure · AWS · Docker]
+```
 
-<br clear="both">
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" width="52" alt="typescript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" width="52" alt="javascript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" width="52" alt="react logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" width="52" alt="nextjs logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" width="52" alt="nodejs logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" width="52" alt="tailwindcss logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" width="52" alt="git logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" width="52" alt="docker logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" width="52" alt="figma logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" height="40" width="52" alt="amazonwebservices logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="40" width="52" alt="arduino logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" width="52" alt="c logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" height="40" width="52" alt="jquery logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" width="52" alt="linux logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" width="52" alt="mongodb logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" width="52" alt="mysql logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="40" width="52" alt="nginx logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" width="52" alt="postgresql logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" width="52" alt="python logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/socketio/socketio-original.svg" height="40" width="52" alt="socketio logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" width="52" alt="github logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="40" width="52" alt="django logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" width="52" alt="cplusplus logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" width="52" alt="java logo"  />
-</div>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&username=hiborn4" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&username=hiborn4" height="150" alt="languages graph"  />
-</div>
-
-<br />
-
-###
-
-<div align="center">
-  <a href="https://twitter.com/ShirkeAryan2234/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/aryan-shirke/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-</div>
-
-###
+## Featured projects
+| Project | What it does |
+|---|---|
+| [TravelMind](https://github.com/HiBorn4/TravelMind_AI_Backend) | Agentic RAG tourism assistant with app and admin dashboard |
+| [VoxTrail](https://github.com/HiBorn4/VoxTrail) | Ask questions in plain English, get BigQuery SQL and charts |
+| [TradeFlow-AI](https://github.com/HiBorn4/TradeFlow-AI) | Classifies logistics PDFs and extracts structured data |
+| [BRD-Genius](https://github.com/HiBorn4/BRD-Genius) | Turns meetings and documents into requirements documents |
+| [Glimpse](https://github.com/HiBorn4/glimpse-classic) | Find your event photos with face search |
+| [Multimodal Sentiment (TFN)](https://github.com/HiBorn4/TensorFusion_Network_for_Multimodal_sentiment_analysis) | Tensor Fusion Network on CMU-MOSI |
