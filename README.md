@@ -1,17 +1,14 @@
-<h1 align="center">Aryan Shirke</h1>
-<p align="center"><b>AI Product Manager who builds</b> · MPS Information Science @ Cornell (May 2027)</p>
+<h1 align="center">HiBorn4</h1>
+<p align="center"><b>AI Product Manager who builds</b></p>
 <p align="center">
   <a href="https://aryanshirke.com">Website</a> ·
-  <a href="https://www.linkedin.com/in/aryan-shirke/">LinkedIn</a> ·
-  <a href="https://twitter.com/ShirkeAryan2234">X</a>
+  <a href="https://www.linkedin.com/in/aryan-shirke/">LinkedIn</a>
 </p>
 
 ## About me
-- 🎓 Master of Professional Studies, Information Science, **Cornell University**. B.Tech CSE, IIIT Dharwad (2025)
-- 🔭 Product Lead on a Cornell MPS capstone with Google: an open-source causal inference framework
-- 🧑‍🏫 Teaching Assistant Lead, INFO 4125/5125 Project Management
-- 💼 Previously Product Lead at Mahindra and freelance AI product consultant
-- 🚀 Founder of Glimpse, an AI-native event photo platform
+- Building AI products from idea to launch: agents, RAG and document intelligence
+- Developing an open-source causal inference framework
+- Founder of Glimpse, an AI-native event photo platform
 
 ## What I work with
 
